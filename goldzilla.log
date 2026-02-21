@@ -1,0 +1,16 @@
+2026-02-17 20:03:02,201 - INFO - Bot started
+2026-02-17 20:03:02,231 - INFO - Connecting to MT5...
+2026-02-17 20:03:02,916 - INFO - STOPPING - DEMO account required in config.py
+2026-02-17 20:03:02,968 - INFO - Failed to connect to MT5
+2026-02-17 20:18:10,541 - INFO - Bot started
+2026-02-17 20:18:10,542 - INFO - Connecting to MT5...
+2026-02-17 20:18:10,567 - INFO - Connected to DEMO: MetaQuotes-Demo
+2026-02-17 20:18:10,568 - INFO - Account: 103180414 | Balance: $10000.00
+2026-02-17 21:04:00,690 - INFO - Bot started
+2026-02-17 21:04:00,691 - INFO - Connecting to MT5...
+2026-02-17 21:04:00,711 - INFO - Connected to DEMO: MetaQuotes-Demo
+2026-02-17 21:04:00,723 - INFO - Account: 103180414 | Balance: $10000.00
+2026-02-17 21:06:09,772 - INFO - Bot started
+2026-02-17 21:06:09,773 - INFO - Connecting to MT5...
+2026-02-17 21:06:09,791 - INFO - Connected to DEMO: MetaQuotes-Demo
+2026-02-17 21:06:09,792 - INFO - Account: 103180414 | Balance: $10000.00
